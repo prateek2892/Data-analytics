@@ -1,0 +1,12 @@
+{
+  "enabled_metrics": [
+    "Total Spend",
+    "SLA Breach %",
+    "Category Spend",
+    "Supplier Spend",
+    "Monthly Spend",
+    "Plant Spend",
+    "CAP/OP/IM/SRVS",
+    "Maverick Spend"
+  ]
+}
